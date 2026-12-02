@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Dynamic Leaderboard - for Brian",
     "description": "Top AI tools ranked by custom weighting: Popularity 40%, Performance 25%, Cost 10%, Privacy 10%, Innovation 15%.",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "weights": {
       "popularity": 0.4,
       "performance": 0.25,
@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "Netomi unlocks the agentic web for the enterprise (2026-11-30)",
+          "whats_new": "OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion (2026-12-02)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://openai.com/business/customer-stories/netomi-2026"
+            "news": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "Anthropic says its AI hasn\u2019t broken current encryption standards (2026-11-30)",
+          "whats_new": "The Clay Mathematics Institute, which promised $1M to anyone who solved the Riemann hypothesis, says it is debating whether to award it to Anthropic's Alp\u00f6ge (Joe Tidy/BBC) (2026-12-02)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+            "news": "https://www.techmeme.com/261202/p9#a261202p9"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Amazon launches AI office apps to challenge Microsoft and Google (2026-11-30)",
+          "whats_new": "Google will allow you to opt out of AI training without losing your search history (2026-12-01)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+            "news": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
           },
           "total": 83.25
         },
