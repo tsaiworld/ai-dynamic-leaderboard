@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Dynamic Leaderboard - for Brian",
     "description": "Top AI tools ranked by custom weighting: Popularity 40%, Performance 25%, Cost 10%, Privacy 10%, Innovation 15%.",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-03",
     "weights": {
       "popularity": 0.4,
       "performance": 0.25,
@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion (2026-12-02)",
+          "whats_new": "Intuit and OpenAI build NightFalcon to secure complex workflows (2026-12-03)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"
+            "news": "https://openai.com/business/customer-stories/intuit"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "The Clay Mathematics Institute, which promised $1M to anyone who solved the Riemann hypothesis, says it is debating whether to award it to Anthropic's Alp\u00f6ge (Joe Tidy/BBC) (2026-12-02)",
+          "whats_new": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns (2026-12-03)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.techmeme.com/261202/p9#a261202p9"
+            "news": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Google will allow you to opt out of AI training without losing your search history (2026-12-01)",
+          "whats_new": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do (2026-12-02)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+            "news": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
           },
           "total": 83.25
         },
@@ -214,7 +214,7 @@
       "entries": [
         {
           "tool": "OpenAI GPTs / Assistants",
-          "whats_new": "GPT-6 models demonstrate intrinsic protein-design capabilities (2026-11-24)",
+          "whats_new": "Bringing dots to more people in ChatGPT (2026-12-02)",
           "best_used_for": "No-code assistants, automation",
           "pro": "Simple to stand up",
           "con": "Limited autonomy & connectors",
@@ -226,7 +226,7 @@
             "innovation": 84
           },
           "links": {
-            "news": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+            "news": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
           },
           "total": 84.1
         },
