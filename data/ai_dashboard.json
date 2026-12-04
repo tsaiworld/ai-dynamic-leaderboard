@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Dynamic Leaderboard - for Brian",
     "description": "Top AI tools ranked by custom weighting: Popularity 40%, Performance 25%, Cost 10%, Privacy 10%, Innovation 15%.",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "weights": {
       "popularity": 0.4,
       "performance": 0.25,
@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "Intuit and OpenAI build NightFalcon to secure complex workflows (2026-12-03)",
+          "whats_new": "Responding to OpenAI releasing its models' \"perplexity\", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing (Jared Kaplan/Anthropic) (2026-12-04)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://openai.com/business/customer-stories/intuit"
+            "news": "https://www.techmeme.com/261204/p30#a261204p30"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns (2026-12-03)",
+          "whats_new": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish) (2026-12-04)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
+            "news": "https://www.techmeme.com/261204/p28#a261204p28"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do (2026-12-02)",
+          "whats_new": "Google has a new game-making tool for \u2018co-creation\u2019 with AI (2026-12-03)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+            "news": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
           },
           "total": 83.25
         },
@@ -214,7 +214,7 @@
       "entries": [
         {
           "tool": "OpenAI GPTs / Assistants",
-          "whats_new": "Bringing dots to more people in ChatGPT (2026-12-02)",
+          "whats_new": "Expanding AI access for California\u2019s public servants (2026-12-04)",
           "best_used_for": "No-code assistants, automation",
           "pro": "Simple to stand up",
           "con": "Limited autonomy & connectors",
@@ -226,7 +226,7 @@
             "innovation": 84
           },
           "links": {
-            "news": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+            "news": "https://openai.com/index/expanding-ai-access-california-government"
           },
           "total": 84.1
         },
