@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Dynamic Leaderboard - for Brian",
     "description": "Top AI tools ranked by custom weighting: Popularity 40%, Performance 25%, Cost 10%, Privacy 10%, Innovation 15%.",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-06",
     "weights": {
       "popularity": 0.4,
       "performance": 0.25,
@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "Joint statement from OpenAI and Anthropic on recent advances in cryptography (2026-12-05)",
+          "whats_new": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters) (2026-12-06)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            "news": "https://www.techmeme.com/261206/p12#a261206p12"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "Can A.I. Help You Get a Second Date? (2026-12-04)",
+          "whats_new": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times) (2026-12-06)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html"
+            "news": "https://www.techmeme.com/261206/p9#a261206p9"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Google has a new game-making tool for \u2018co-creation\u2019 with AI (2026-12-03)",
+          "whats_new": "Why A.I. Is Pitting Schools Against Google (2026-11-30)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+            "news": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html"
           },
           "total": 83.25
         },
