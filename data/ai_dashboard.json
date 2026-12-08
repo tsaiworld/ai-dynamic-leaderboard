@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "Nvidia, Microsoft, and OpenAI team up to connect AI agents (2026-12-07)",
+          "whats_new": "Scaling a coordinated response to critical vulnerabilities (2026-12-08)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+            "news": "https://openai.com/index/vulnerability-response-with-ai"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "Anthropic's Levent Alp\u00f6ge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__) (2026-12-07)",
+          "whats_new": "Anthropic blocks Claude from cybersecurity research that could crack encryption (2026-12-08)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.techmeme.com/261207/p65#a261207p65"
+            "news": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Why A.I. Is Pitting Schools Against Google (2026-11-30)",
+          "whats_new": "Google\u2019s Nano Banana 3 AI image generator can match your custom style (2026-12-08)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html"
+            "news": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
           },
           "total": 83.25
         },
@@ -214,7 +214,7 @@
       "entries": [
         {
           "tool": "OpenAI GPTs / Assistants",
-          "whats_new": "Expanding AI access for California\u2019s public servants (2026-12-04)",
+          "whats_new": "Perplexity builds and secures AI search with Codex and Daybreak (2026-12-08)",
           "best_used_for": "No-code assistants, automation",
           "pro": "Simple to stand up",
           "con": "Limited autonomy & connectors",
@@ -226,7 +226,7 @@
             "innovation": 84
           },
           "links": {
-            "news": "https://openai.com/index/expanding-ai-access-california-government"
+            "news": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
           },
           "total": 84.1
         },
