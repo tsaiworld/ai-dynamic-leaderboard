@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Dynamic Leaderboard - for Brian",
     "description": "Top AI tools ranked by custom weighting: Popularity 40%, Performance 25%, Cost 10%, Privacy 10%, Innovation 15%.",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-11",
     "weights": {
       "popularity": 0.4,
       "performance": 0.25,
@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm (2026-12-09)",
+          "whats_new": "Investing in San Francisco (2026-12-10)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://openai.com/index/violence-interventions-in-chatgpt"
+            "news": "https://openai.com/index/investing-in-san-francisco-housing"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise (Ivan Mehta/TechCrunch) (2026-12-09)",
+          "whats_new": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude (2026-12-10)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.techmeme.com/261209/p58#a261209p58"
+            "news": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Google is rolling out its Gemini AI agent for work (2026-12-09)",
+          "whats_new": "Google\u2019s new Gemini transcription models are built right into the app (2026-12-10)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+            "news": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
           },
           "total": 83.25
         },
