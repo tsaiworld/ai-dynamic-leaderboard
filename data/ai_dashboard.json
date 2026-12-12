@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Dynamic Leaderboard - for Brian",
     "description": "Top AI tools ranked by custom weighting: Popularity 40%, Performance 25%, Cost 10%, Privacy 10%, Innovation 15%.",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "weights": {
       "popularity": 0.4,
       "performance": 0.25,
@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "Investing in San Francisco (2026-12-10)",
+          "whats_new": "OpenAI says GPT-6.3 Astra now natively understands video and audio (2026-12-11)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,7 +31,7 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://openai.com/index/investing-in-san-francisco-housing"
+            "news": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
           },
           "total": 88.65
         },
@@ -55,7 +55,7 @@
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Google\u2019s new Gemini transcription models are built right into the app (2026-12-10)",
+          "whats_new": "Google\u2019s SynthID Detector is checking for C2PA metadata now (2026-12-11)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+            "news": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
           },
           "total": 83.25
         },
@@ -214,7 +214,7 @@
       "entries": [
         {
           "tool": "OpenAI GPTs / Assistants",
-          "whats_new": "How much water and electricity does AI use? (2026-12-09)",
+          "whats_new": "Introducing GPT\u20116.3 Astra (2026-12-11)",
           "best_used_for": "No-code assistants, automation",
           "pro": "Simple to stand up",
           "con": "Limited autonomy & connectors",
@@ -226,7 +226,7 @@
             "innovation": 84
           },
           "links": {
-            "news": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+            "news": "https://openai.com/index/introducing-gpt-6-3-astra"
           },
           "total": 84.1
         },
