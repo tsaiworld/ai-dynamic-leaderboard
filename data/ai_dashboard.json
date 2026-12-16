@@ -19,7 +19,7 @@
       "entries": [
         {
           "tool": "GPT-4o (OpenAI)",
-          "whats_new": "Dynamic Weird Machine Programming (2026-12-15)",
+          "whats_new": "How Deutsche Telekom turns conversation into connection (2026-12-16)",
           "best_used_for": "Enterprise chat, agents, reasoning",
           "pro": "Best-in-class reasoning and ecosystem integrations",
           "con": "Closed ecosystem & variable pricing",
@@ -31,13 +31,13 @@
             "innovation": 92
           },
           "links": {
-            "news": "https://openai.com/index/dynamic-weird-machine-programming"
+            "news": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
           },
           "total": 88.65
         },
         {
           "tool": "Claude 3.5 (Anthropic)",
-          "whats_new": "Former Microsoft exec Joe Belfiore is back with a new AI app (2026-12-15)",
+          "whats_new": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude) (2026-12-16)",
           "best_used_for": "Research, doc analysis, coding help",
           "pro": "Very long context & high safety",
           "con": "Limited integration surface vs competitors",
@@ -49,13 +49,13 @@
             "innovation": 85
           },
           "links": {
-            "news": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+            "news": "https://www.techmeme.com/261216/p60#a261216p60"
           },
           "total": 85.15
         },
         {
           "tool": "Gemini 1.5 Pro (Google)",
-          "whats_new": "Gemini\u2019s computer use is now free on Mac (2026-12-15)",
+          "whats_new": "Google scraps plan to force schools to allow AI summaries to use search (2026-12-16)",
           "best_used_for": "Business workflows & search-integrated tasks",
           "pro": "Tight Google Workspace integration",
           "con": "API pricing complexity",
@@ -67,7 +67,7 @@
             "innovation": 83
           },
           "links": {
-            "news": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+            "news": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
           },
           "total": 83.25
         },
@@ -214,7 +214,7 @@
       "entries": [
         {
           "tool": "OpenAI GPTs / Assistants",
-          "whats_new": "How Meesho lets AI clear low-risk pull requests (2026-12-15)",
+          "whats_new": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future (2026-12-16)",
           "best_used_for": "No-code assistants, automation",
           "pro": "Simple to stand up",
           "con": "Limited autonomy & connectors",
@@ -226,7 +226,7 @@
             "innovation": 84
           },
           "links": {
-            "news": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+            "news": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
           },
           "total": 84.1
         },
